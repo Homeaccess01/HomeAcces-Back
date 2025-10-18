@@ -19,8 +19,8 @@ export default {
         host : process.env.MONGODB_HOST || 'localhost',
         port : process.env.MONGODB_PORT || 27017,
         database : process.env.MONGODB_DB || 'condo_management',
-        user : process.env.MONGODB_USER || 'root',
-        password : process.env.MONGODB_PASSWORD || '',
+        user : process.env.MONGODB_USER || 'homeaccesssec2025',
+        password : process.env.MONGODB_PASSWORD || 't9ovNhiIsjNw8YVm',
     },
     
     email:{

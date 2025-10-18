@@ -1,9 +1,10 @@
 import mongoose from "mongoose";
 import config from "../config.js";
 
+
 const dbconfig = {
   uri: config.mongodb.user && config.mongodb.password
-      ? `mongodb+srv://${config.mongodb.user}:${config.mongodb.password}@cluster0.yxt6q.mongodb.net/${config.mongodb.database}?retryWrites=true&w=majority&authSource=admin&ssl=true`
+      ? `mongodb+srv://${config.mongodb.user}:${config.mongodb.password}@semillero.02c0y.mongodb.net/${config.mongodb.database}?retryWrites=true&w=majority&authSource=admin&ssl=true`
     : `mongodb://${config.mongodb.host}/${config.mongodb.database}`,
   options: {
     useNewUrlParser: true,
